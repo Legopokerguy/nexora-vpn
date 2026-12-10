@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="NEXORA VPN — a privacy-focused VPN concept built around simple, secure connections.">
+<title>NEXORA VPN — Your internet. Your privacy.</title>
+<style>
+:root{--bg:#080d19;--panel:#101a2d;--panel2:#0d1526;--text:#f4f7ff;--muted:#aab6cc;--blue:#5b8cff;--cyan:#52d8e8;--line:#24334e;--purple:#8b70ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1a2b59 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.13em;font-size:18px}.mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;box-shadow:0 0 28px #648cff55}
+.mark svg{width:21px}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 18px;font-weight:750;background:linear-gradient(110deg,var(--blue),var(--purple));color:white;cursor:pointer;box-shadow:0 8px 30px #526fff33}.btn.secondary{background:#ffffff0b;border:1px solid var(--line);box-shadow:none}
+.hero{padding:94px 0 76px;display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;padding:7px 12px;border:1px solid #5b8cff55;background:#5b8cff12;color:#b9ccff;border-radius:99px;font-size:12px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.dot{width:7px;height:7px;background:#5de0b0;border-radius:50%;box-shadow:0 0 12px #5de0b0}
+h1{font-size:clamp(44px,6vw,70px);line-height:1.03;letter-spacing:-.055em;margin:22px 0 20px}h1 span{background:linear-gradient(100deg,#8eb5ff,#a58cff 60%,#67ddec);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 22px}.fine{font-size:12px;color:#8190aa}
+.visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{width:310px;height:310px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#92b7ff 0,#557bff 12%,#342a86 43%,#111a35 68%,transparent 70%);filter:drop-shadow(0 0 55px #526cff55);position:relative}
+.orb:before,.orb:after{content:"";position:absolute;border:1px solid #9cb8ff55;border-radius:50%;inset:24px;transform:rotate(-28deg) scaleX(.42)}.orb:after{transform:rotate(55deg) scaleX(.42)}
+.shield{position:absolute;width:108px;height:126px;display:grid;place-items:center;background:linear-gradient(145deg,#ffffff22,#ffffff08);border:1px solid #ffffff55;border-radius:32px 32px 42px 42px;backdrop-filter:blur(12px);box-shadow:0 18px 55px #05091699}
+.shield svg{width:54px;filter:drop-shadow(0 0 12px #8db5ff)}
+.float{position:absolute;background:#111c31dd;border:1px solid #344666;border-radius:14px;padding:12px 15px;box-shadow:0 14px 35px #0005;font-size:13px;color:#dce7ff}.float strong{display:block;font-size:14px}.f1{top:35px;right:0}.f2{bottom:38px;left:0}
+section{padding:70px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:36px;letter-spacing:-.04em;margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,#14213a,#0e1729);border:1px solid var(--line);border-radius:20px;padding:24px}.ico{width:42px;height:42px;border-radius:13px;background:#648cff20;color:#9bb8ff;display:grid;place-items:center;margin-bottom:17px}.ico svg{width:22px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:790px;margin:auto}.price-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:28px}.price-card.featured{border-color:#718eff;box-shadow:0 0 0 1px #718eff33,0 20px 60px #253b8c22}.tag{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#9fbaff;font-weight:800}.price{font-size:42px;font-weight:850;letter-spacing:-.05em;margin:12px 0 2px}.price small{font-size:14px;color:var(--muted);font-weight:500;letter-spacing:0}.price-card p{color:var(--muted);font-size:14px}.price-card ul{padding:0;list-style:none;margin:20px 0 24px}.price-card li{margin:10px 0;color:#dce5f5;font-size:14px}.price-card li:before{content:"✓";color:#63dfb2;margin-right:10px;font-weight:900}
+.note{max-width:790px;margin:20px auto 0;padding:13px 16px;border:1px solid #5b8cff44;background:#5b8cff0d;border-radius:12px;color:#b9c9e5;font-size:12px}
+.cta{background:linear-gradient(120deg,#182c59,#211b50);border:1px solid #5369b4;border-radius:24px;padding:38px;text-align:center}.cta h2{font-size:32px;margin:0 0 8px}.cta p{color:#c0cce2;margin:0 0 22px}
+footer{padding:28px 0 42px;border-top:1px solid #ffffff12;color:#8795ad;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.modal-back{position:fixed;inset:0;background:#030712cc;display:none;place-items:center;padding:20px;z-index:5}.modal{max-width:440px;background:#111d32;border:1px solid #405477;border-radius:20px;padding:25px;box-shadow:0 20px 80px #0009}.modal h3{margin:0 0 8px}.modal p{color:var(--muted);font-size:14px}.modal .btn{margin-top:8px}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0 35px;gap:10px}.visual{min-height:330px}.orb{width:250px;height:250px}.f1{right:0}.grid{grid-template-columns:1fr}.pricing{grid-template-columns:1fr}.section-head h2{font-size:30px}.cta{padding:28px 20px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+<a class="brand" href="#"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2 20 5v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span>NEXORA</a>
+<div class="navlinks"><a href="#features">Features</a><a href="#plans">Plans</a><a href="#about">About</a></div>
+<a class="btn secondary" href="#plans">View plans</a>
+</nav>
+</header>
+<main>
+<div class="wrap hero">
+<div>
+<div class="eyebrow"><span class="dot"></span> VPN SERVICE — IN DEVELOPMENT</div>
+<h1>Your internet.<br><span>Your privacy.</span></h1>
+<p class="lead">A simpler way to think about online privacy. NEXORA is being built around secure connections, clear controls, and a clean experience across your devices.</p>
+<div class="actions"><a class="btn" href="#plans">Explore plans&nbsp; →</a><button class="btn secondary" id="connectBtn">Preview the app</button></div>
+<div class="fine">Transparent by design. No claim that the VPN is live yet.</div>
+</div>
+<div class="visual" aria-label="Abstract digital shield illustration">
+<div class="orb"></div><div class="shield"><svg viewBox="0 0 64 72" fill="none" stroke="#dbe8ff" stroke-width="3"><path d="M32 4 55 13v17c0 17-10 29-23 37C19 59 9 47 9 30V13L32 4Z"/><path d="m21 34 7 7 16-17" stroke="#70e5d1" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="float f1"><strong>Privacy first</strong><span>Designed with care</span></div>
+<div class="float f2"><strong>Multi-device</strong><span>Phone + computer</span></div>
+</div>
+</div>
+<section id="features">
+<div class="wrap">
+<div class="section-head"><h2>Built for everyday privacy</h2><p>Simple tools and clear information, without confusing settings or exaggerated promises.</p></div>
+<div class="grid">
+<div class="card"><div class="ico">◇</div><h3>Modern protocol</h3><p>Planned WireGuard support for efficient, encrypted VPN connections.</p></div>
+<div class="card"><div class="ico">⌘</div><h3>Your devices</h3><p>The roadmap includes iOS, Android, Windows, and macOS.</p></div>
+<div class="card"><div class="ico">◎</div><h3>Clear controls</h3><p>A straightforward app experience for choosing a location and managing a connection.</p></div>
+</div>
+</div>
+</section>
+<section id="plans">
+<div class="wrap">
+<div class="section-head"><h2>Plans that make sense</h2><p>Proposed launch plans. Pricing and limits are not active or available for purchase yet.</p></div>
+<div class="pricing">
+<div class="price-card"><div class="tag">Starter</div><div class="price">Free</div><p>For trying the NEXORA experience.</p><ul><li>Basic app experience</li><li>Limited locations (planned)</li><li>One device (proposed)</li></ul><button class="btn secondary planBtn" data-plan="Starter">Join launch updates</button></div>
+<div class="price-card featured"><div class="tag">Premium · planned</div><div class="price">$4.99 <small>/ month proposed</small></div><p>More flexibility for everyday use.</p><ul><li>More locations (planned)</li><li>Multiple devices (proposed)</li><li>Priority support (planned)</li></ul><button class="btn planBtn" data-plan="Premium">Join launch updates</button></div>
+</div>
+<div class="note">NEXORA is currently a concept/website prototype. No VPN tunnel, account service, server network, subscription billing, or email collection is connected. Do not rely on this prototype to protect internet traffic.</div>
+</div>
+</section>
+<section id="about">
+<div class="wrap"><div class="cta"><h2>Privacy should feel simple.</h2><p>NEXORA is being built step by step, with honest communication about what is and isn't ready.</p><a class="btn" href="mailto:hello@nexoravpn.example?subject=NEXORA%20launch%20updates">Contact the project</a></div></div>
+</section>
+</main>
+<footer><div class="wrap foot"><div>© 2026 NEXORA VPN · Project prototype</div><div>Privacy · Terms · Support — coming before launch</div></div></footer>
+<div class="modal-back" id="modal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><h3 id="modalTitle">App preview</h3><p>This is a website preview only. The VPN connection feature is not active yet, and this button does not connect to a VPN server.</p><button class="btn" id="closeModal">Got it</button></div></div>
+<script>
+const modal=document.getElementById('modal');
+document.getElementById('connectBtn').addEventListener('click',()=>modal.style.display='grid');
+document.getElementById('closeModal').addEventListener('click',()=>modal.style.display='none');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.style.display='none'});
+document.querySelectorAll('.planBtn').forEach(b=>b.addEventListener('click',()=>{document.getElementById('modalTitle').textContent=b.dataset.plan+' plan';document.querySelector('.modal p').textContent='Launch signups are not connected yet. No account or payment will be collected by this prototype.';modal.style.display='grid'}));
+</script>
+</body></html>
