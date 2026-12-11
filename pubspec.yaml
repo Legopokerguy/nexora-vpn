@@ -1,7 +1,7 @@
 name: nexora_vpn
-description: NEXORA VPN cross-platform app starter for iOS, Android, Windows, and macOS.
+description: NEXORA VPN app
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.0+1
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -9,7 +9,6 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.8
 
 dev_dependencies:
   flutter_test:
